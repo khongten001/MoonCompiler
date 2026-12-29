@@ -5092,7 +5092,7 @@
     },
     "sources": {
       "current": {
-        "commit": "5bf9d12c372a76b3752080af2a43aa498d278ee9",
+        "commit": "d0024480f2324bc5a59864afaba646efa4856e92",
         "compiler_allow": [
           "moonbot-compiler-beta"
         ],
